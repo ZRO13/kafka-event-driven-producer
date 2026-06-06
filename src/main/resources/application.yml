@@ -1,0 +1,8 @@
+server:
+  port: 8000
+
+spring:
+  main:
+    allow-bean-definition-overriding: true # 👈 ESTO EVITA EL ERROR DE DUPLICADOS
+  kafka:
+    bootstrap-servers: 127.0.0.1:9002
